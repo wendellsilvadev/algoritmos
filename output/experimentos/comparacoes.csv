@@ -1,0 +1,8 @@
+series,configuration,pattern,m,characters,files,occurrences,naive_preprocessing,naive_search,kmp_preprocessing,kmp_search
+N,N1,import ,7,606640,87,287,0,630952,6,628986
+N,N2,import ,7,11440531,418,1005,0,11910553,6,11882645
+N,N3,import ,7,12550172,577,1835,0,13069596,6,13032469
+m,M1,d,1,12550172,577,299793,0,12550172,0,12550172
+m,M2,def ,4,12550172,577,1188,0,12937681,3,12848773
+m,M3,def convert_real_to_text(,25,12550172,577,1,0,12926947,24,12849931
+extra,A1,__BUSCA_EXPERIMENTO_AUSENTE_42__,32,12550172,577,0,0,12715284,35,12732260

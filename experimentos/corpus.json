@@ -1,0 +1,17 @@
+[
+  {
+    "identifier": "brazilian-utils/python",
+    "url": "https://github.com/brazilian-utils/python",
+    "commit": "b5714a9cb40e01ef490579ff9bff26b8ed36aba8"
+  },
+  {
+    "identifier": "BrasilAPI/BrasilAPI",
+    "url": "https://github.com/BrasilAPI/BrasilAPI",
+    "commit": "0c229b4e56d0c8f789e1162b6a71d6ea1d54fc8b"
+  },
+  {
+    "identifier": "turicas/rows",
+    "url": "https://github.com/turicas/rows",
+    "commit": "ac41be21306fe1d937dbc3c3577a356987c64f63"
+  }
+]
